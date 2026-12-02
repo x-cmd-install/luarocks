@@ -1,16 +1,61 @@
-- repo: manjaro_stable
-  subrepo: extra
+- repo: kali_rolling
+  subrepo: main
   srcname: luarocks
-  binname: lua-luarocks
-  visiblename: lua-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: manjaro_testing
-  subrepo: extra
+  binnames:
+    - luarocks
+  visiblename: luarocks
+  version: 3.11.1
+  origversion: 3.11.1+dfsg-3
+  status: outdated
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - kapouer@melix.org
+  categories:
+    - interpreters
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: luarocks
+  binnames:
+    - luarocks
+  visiblename: luarocks
+  version: 3.8.0
+  origversion: 3.8.0+dfsg1-1
+  status: outdated
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - kapouer@melix.org
+  categories:
+    - interpreters
+- repo: raspbian_stable
+  subrepo: main
+  srcname: luarocks
+  binnames:
+    - luarocks
+  visiblename: luarocks
+  version: 3.8.0
+  origversion: 3.8.0+dfsg1-1
+  status: outdated
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - kapouer@melix.org
+  categories:
+    - interpreters
+- repo: raspbian_testing
+  subrepo: main
+  srcname: luarocks
+  binnames:
+    - luarocks
+  visiblename: luarocks
+  version: 3.11.1
+  origversion: 3.11.1+dfsg-3
+  status: outdated
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - kapouer@melix.org
+  categories:
+    - interpreters
+- repo: artix
+  subrepo: world
   srcname: luarocks
   binname: lua54-luarocks
   visiblename: lua54-luarocks
@@ -20,127 +65,12 @@
   summary: Deployment and management system for Lua modules
   licenses:
     - custom
-- repo: manjaro_testing
-  subrepo: extra
+- repo: luarocks
   srcname: luarocks
-  binname: lua53-luarocks
-  visiblename: lua53-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: luarocks
-  binname: lua53-luarocks
-  visiblename: lua53-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: luarocks
-  binname: luarocks
   visiblename: luarocks
   version: 3.13.0
-  origversion: 3.13.0-5
+  origversion: 3.13.0-1
   status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: luarocks
-  binname: luarocks
-  visiblename: luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: luarocks
-  binname: lua51-luarocks
-  visiblename: lua51-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: luarocks
-  binname: lua-luarocks
-  visiblename: lua-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: luarocks
-  binname: lua52-luarocks
-  visiblename: lua52-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: luarocks
-  binname: lua52-luarocks
-  visiblename: lua52-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: luarocks
-  binname: luarocks
-  visiblename: luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: luarocks
-  binname: lua54-luarocks
-  visiblename: lua54-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: luarocks
-  binname: lua51-luarocks
-  visiblename: lua51-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
 - repo: adelie_current
   subrepo: user
   srcname: luarocks
@@ -163,69 +93,6 @@
   summary: LuaRocks is the package manager for the Lua programming language
   licenses:
     - custom
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: luarocks
-  binname: lua-luarocks
-  visiblename: lua-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: alpine_3_17
-  subrepo: community
-  srcname: luarocks
-  binname: luarocks
-  visiblename: luarocks
-  version: 2.4.4
-  origversion: 2.4.4-r2
-  status: outdated
-  summary: Deployment and management system for Lua modules
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: luarocks
-  binname: luarocks5.1
-  visiblename: luarocks5.1
-  version: 2.4.4
-  origversion: 2.4.4-r2
-  status: outdated
-  summary: Deployment and management system for Lua 5.1 modules
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: luarocks
-  binname: luarocks5.2
-  visiblename: luarocks5.2
-  version: 2.4.4
-  origversion: 2.4.4-r2
-  status: outdated
-  summary: Deployment and management system for Lua 5.2 modules
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: luarocks
-  binname: luarocks5.3
-  visiblename: luarocks5.3
-  version: 2.4.4
-  origversion: 2.4.4-r2
-  status: outdated
-  summary: Deployment and management system for Lua 5.3 modules
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: luarocks
@@ -317,17 +184,6 @@
     - jakub@jirutka.cz
   licenses:
     - MIT
-- repo: arch
-  subrepo: extra
-  srcname: luarocks
-  binname: lua53-luarocks
-  visiblename: lua53-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
 - repo: alpine_3_19
   subrepo: community
   srcname: luarocks
@@ -419,6 +275,13 @@
     - jakub@jirutka.cz
   licenses:
     - MIT
+- repo: homebrew
+  srcname: luarocks
+  visiblename: luarocks
+  version: 3.13.0
+  origversion: null
+  status: newest
+  summary: Package manager for the Lua programming language
 - repo: alpine_3_20
   subrepo: community
   srcname: luarocks
@@ -588,17 +451,6 @@
     - jakub@jirutka.cz
   licenses:
     - MIT
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: luarocks
-  binname: lua54-luarocks
-  visiblename: lua54-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
 - repo: alpine_3_23
   subrepo: community
   srcname: luarocks
@@ -729,17 +581,6 @@
     - jakub@jirutka.cz
   licenses:
     - MIT
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: luarocks
-  binname: lua52-luarocks
-  visiblename: lua52-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
 - repo: alpine_edge
   subrepo: community
   srcname: luarocks
@@ -841,6 +682,28 @@
 - repo: arch
   subrepo: extra
   srcname: luarocks
+  binname: lua52-luarocks
+  visiblename: lua52-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: arch
+  subrepo: extra
+  srcname: luarocks
+  binname: lua54-luarocks
+  visiblename: lua54-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: arch
+  subrepo: extra
+  srcname: luarocks
   binname: luarocks
   visiblename: luarocks
   version: 3.13.0
@@ -863,6 +726,17 @@
 - repo: arch
   subrepo: extra
   srcname: luarocks
+  binname: lua53-luarocks
+  visiblename: lua53-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: arch
+  subrepo: extra
+  srcname: luarocks
   binname: lua-luarocks
   visiblename: lua-luarocks
   version: 3.13.0
@@ -871,26 +745,16 @@
   summary: Deployment and management system for Lua modules
   licenses:
     - custom
-- repo: arch
-  subrepo: extra
-  srcname: luarocks
-  binname: lua52-luarocks
-  visiblename: lua52-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
+- repo: aur
+  srcname: luarocks-git
+  binname: luarocks-git
+  visiblename: luarocks-git
+  version: v3.11.0.r12.gdc0af58
+  origversion: v3.11.0.r12.gdc0af58-2
+  status: rolling
   summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: arch
-  subrepo: extra
-  srcname: luarocks
-  binname: lua54-luarocks
-  visiblename: lua54-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
+  maintainers:
+    - taba@aur
   licenses:
     - custom
 - repo: aur
@@ -905,29 +769,6 @@
     - sergeantbiggs@aur
   licenses:
     - MIT
-- repo: aur
-  srcname: luarocks-git
-  binname: luarocks-git
-  visiblename: luarocks-git
-  version: v3.11.0.r12.gdc0af58
-  origversion: v3.11.0.r12.gdc0af58-2
-  status: rolling
-  summary: Deployment and management system for Lua modules
-  maintainers:
-    - taba@aur
-  licenses:
-    - custom
-- repo: artix
-  subrepo: world
-  srcname: luarocks
-  binname: lua53-luarocks
-  visiblename: lua53-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
 - repo: artix
   subrepo: world
   srcname: luarocks
@@ -953,8 +794,8 @@
 - repo: artix
   subrepo: world
   srcname: luarocks
-  binname: lua54-luarocks
-  visiblename: lua54-luarocks
+  binname: lua53-luarocks
+  visiblename: lua53-luarocks
   version: 3.13.0
   origversion: 3.13.0-5
   status: newest
@@ -1142,6 +983,13 @@
     - kapouer@melix.org
   categories:
     - interpreters
+- repo: homebrew
+  srcname: luarocks
+  visiblename: luarocks
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Package manager for the Lua programming language
 - repo: debian_unstable
   subrepo: sid/main
   srcname: luarocks
@@ -1245,28 +1093,14 @@
     - MIT
   categories:
     - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: luarocks
-  binnames:
-    - luarocks
-  visiblename: luarocks
-  version: 3.9.2
-  origversion: 3.9.2-2.fc39
-  status: outdated
-  summary: A deployment and management system for Lua modules
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_39
+- repo: fedora_40
   subrepo: updates
   srcname: luarocks
   binnames:
     - luarocks
   visiblename: luarocks
   version: 3.9.2
-  origversion: 3.9.2-5.fc39
+  origversion: 3.9.2-5.fc40
   status: outdated
   summary: A deployment and management system for Lua modules
   licenses:
@@ -1281,20 +1115,6 @@
   visiblename: luarocks
   version: 3.9.2
   origversion: 3.9.2-4.fc40
-  status: outdated
-  summary: A deployment and management system for Lua modules
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_40
-  subrepo: updates
-  srcname: luarocks
-  binnames:
-    - luarocks
-  visiblename: luarocks
-  version: 3.9.2
-  origversion: 3.9.2-5.fc40
   status: outdated
   summary: A deployment and management system for Lua modules
   licenses:
@@ -1397,17 +1217,6 @@
     - sunpoet@freebsd.org
   categories:
     - devel
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: luarocks
-  binname: lua51-luarocks
-  visiblename: lua51-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
 - repo: freebsd
   srcname: devel/lua-luarocks
   binname: lua52-luarocks
@@ -1502,34 +1311,6 @@
   status: newest
   categories:
     - dev-lua
-- repo: homebrew
-  srcname: luarocks
-  visiblename: luarocks
-  version: 3.13.0
-  origversion: null
-  status: newest
-  summary: Package manager for the Lua programming language
-- repo: homebrew
-  srcname: luarocks
-  visiblename: luarocks
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Package manager for the Lua programming language
-- repo: kali_rolling
-  subrepo: main
-  srcname: luarocks
-  binnames:
-    - luarocks
-  visiblename: luarocks
-  version: 3.11.1
-  origversion: 3.11.1+dfsg-3
-  status: outdated
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - kapouer@melix.org
-  categories:
-    - interpreters
 - repo: liguros_stable
   srcname: dev-lua/luarocks
   visiblename: dev-lua/luarocks
@@ -1594,12 +1375,6 @@
     - MIT
   categories:
     - dev-lua
-- repo: luarocks
-  srcname: luarocks
-  visiblename: luarocks
-  version: 3.13.0
-  origversion: 3.13.0-1
-  status: newest
 - repo: macports
   srcname: lua/lua-luarocks
   binname: lua-luarocks
@@ -1675,6 +1450,19 @@
     - MIT
   categories:
     - lua
+- repo: openeuler_22_03_lts_sp1
+  srcname: luarocks
+  binnames:
+    - luarocks
+  visiblename: luarocks
+  version: 3.5.0
+  origversion: 3.5.0-2.oe2203sp1
+  status: outdated
+  summary: A deployment and management system for Lua modules
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: mageia_10
   subrepo: core/release
   srcname: luarocks
@@ -1703,6 +1491,193 @@
     - MIT
   categories:
     - Development/Other
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: luarocks
+  binname: luarocks
+  visiblename: luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: luarocks
+  binname: lua54-luarocks
+  visiblename: lua54-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: luarocks
+  binname: lua52-luarocks
+  visiblename: lua52-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: luarocks
+  binname: lua-luarocks
+  visiblename: lua-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: luarocks
+  binname: lua53-luarocks
+  visiblename: lua53-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: luarocks
+  binname: lua51-luarocks
+  visiblename: lua51-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: luarocks
+  binname: lua53-luarocks
+  visiblename: lua53-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: luarocks
+  binname: lua54-luarocks
+  visiblename: lua54-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: luarocks
+  binname: lua52-luarocks
+  visiblename: lua52-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: luarocks
+  binname: lua51-luarocks
+  visiblename: lua51-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: luarocks
+  binname: lua-luarocks
+  visiblename: lua-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: luarocks
+  binname: luarocks
+  visiblename: luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: luarocks
+  binname: luarocks
+  visiblename: luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: luarocks
+  binname: lua52-luarocks
+  visiblename: lua52-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: luarocks
+  binname: lua54-luarocks
+  visiblename: lua54-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: luarocks
+  binname: lua51-luarocks
+  visiblename: lua51-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: luarocks
+  binname: lua-luarocks
+  visiblename: lua-luarocks
+  version: 3.13.0
+  origversion: 3.13.0-5
+  status: newest
+  summary: Deployment and management system for Lua modules
+  licenses:
+    - custom
 - repo: manjaro_unstable
   subrepo: extra
   srcname: luarocks
@@ -1996,6 +1971,19 @@
     - MIT
   categories:
     - lua53Packages
+- repo: openeuler_24_03_lts
+  srcname: luarocks
+  binnames:
+    - luarocks
+  visiblename: luarocks
+  version: 3.9.2
+  origversion: 3.9.2-1.oe2403
+  status: outdated
+  summary: A deployment and management system for Lua modules
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: nix_stable_26_05
   srcname: lua54Packages.luarocks
   visiblename: luarocks
@@ -2146,18 +2134,6 @@
     - MIT
   categories:
     - lua55Packages
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
-  srcname: lua53-luarocks
-  visiblename: lua53-luarocks
-  version: 2.4.2
-  origversion: 2.4.2-bp155.2.10
-  status: outdated
-  summary: A deployment and management system for Lua modules
-  licenses:
-    - MIT
-  categories:
-    - Development/Languages/Other
 - repo: nix_unstable
   srcname: luajitPackages.luarocks
   visiblename: luarocks
@@ -2256,19 +2232,6 @@
     - op@openbsd.org
   categories:
     - devel
-- repo: openeuler_22_03_lts_sp1
-  srcname: luarocks
-  binnames:
-    - luarocks
-  visiblename: luarocks
-  version: 3.5.0
-  origversion: 3.5.0-2.oe2203sp1
-  status: outdated
-  summary: A deployment and management system for Lua modules
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: openeuler_22_03_lts_sp3
   srcname: luarocks
   binnames:
@@ -2289,19 +2252,6 @@
   visiblename: luarocks
   version: 3.5.0
   origversion: 3.5.0-4.oe2203sp4
-  status: outdated
-  summary: A deployment and management system for Lua modules
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: openeuler_24_03_lts
-  srcname: luarocks
-  binnames:
-    - luarocks
-  visiblename: luarocks
-  version: 3.9.2
-  origversion: 3.9.2-1.oe2403
   status: outdated
   summary: A deployment and management system for Lua modules
   licenses:
@@ -2376,14 +2326,14 @@
   categories:
     - Development/Other
 - repo: openmandriva_rolling
-  subrepo: unsupported/release
+  subrepo: main/release
   srcname: luarocks
   binnames:
     - luarocks
   visiblename: luarocks
-  version: 2.2.2
-  origversion: 2.2.2-1
-  status: legacy
+  version: 3.13.0
+  origversion: 3.13.0-1
+  status: newest
   summary: Deployment and management system for Lua modules
   maintainers:
     - bero@lindev.ch
@@ -2391,42 +2341,15 @@
     - MIT
   categories:
     - Development/Other
-- repo: parabola
-  subrepo: extra
-  srcname: luarocks
-  binname: lua52-luarocks
-  visiblename: lua52-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
 - repo: openmandriva_rolling
-  subrepo: main/release
+  subrepo: unsupported/release
   srcname: luarocks
   binnames:
     - luarocks
   visiblename: luarocks
-  version: 3.13.0
-  origversion: 3.13.0-1
-  status: newest
-  summary: Deployment and management system for Lua modules
-  maintainers:
-    - bero@lindev.ch
-  licenses:
-    - MIT
-  categories:
-    - Development/Other
-- repo: openmandriva_cooker
-  subrepo: main/release
-  srcname: luarocks
-  binnames:
-    - luarocks
-  visiblename: luarocks
-  version: 3.13.0
-  origversion: 3.13.0-1
-  status: newest
+  version: 2.2.2
+  origversion: 2.2.2-1
+  status: legacy
   summary: Deployment and management system for Lua modules
   maintainers:
     - bero@lindev.ch
@@ -2443,6 +2366,22 @@
   version: 2.2.2
   origversion: 2.2.2-1
   status: legacy
+  summary: Deployment and management system for Lua modules
+  maintainers:
+    - bero@lindev.ch
+  licenses:
+    - MIT
+  categories:
+    - Development/Other
+- repo: openmandriva_cooker
+  subrepo: main/release
+  srcname: luarocks
+  binnames:
+    - luarocks
+  visiblename: luarocks
+  version: 3.13.0
+  origversion: 3.13.0-1
+  status: newest
   summary: Deployment and management system for Lua modules
   maintainers:
     - bero@lindev.ch
@@ -2454,6 +2393,32 @@
   subrepo: main/oss
   srcname: lua51-luarocks
   visiblename: lua51-luarocks
+  version: 2.4.2
+  origversion: 2.4.2-bp155.2.10
+  status: outdated
+  summary: A deployment and management system for Lua modules
+  licenses:
+    - MIT
+  categories:
+    - Development/Languages/Other
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: luarocks
+  binnames:
+    - luarocks
+  visiblename: luarocks
+  version: 3.8.0
+  origversion: 3.8.0+dfsg1-1
+  status: outdated
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - kapouer@melix.org
+  categories:
+    - interpreters
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: lua53-luarocks
+  visiblename: lua53-luarocks
   version: 2.4.2
   origversion: 2.4.2-bp155.2.10
   status: outdated
@@ -2552,61 +2517,6 @@
     - amr.hassan@gmail.com
   categories:
     - lang
-- repo: parabola
-  subrepo: extra
-  srcname: luarocks
-  binname: lua51-luarocks
-  visiblename: lua51-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: parabola
-  subrepo: extra
-  srcname: luarocks
-  binname: luarocks
-  visiblename: luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: parabola
-  subrepo: extra
-  srcname: luarocks
-  binname: lua-luarocks
-  visiblename: lua-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: parabola
-  subrepo: extra
-  srcname: luarocks
-  binname: lua54-luarocks
-  visiblename: lua54-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
-- repo: parabola
-  subrepo: extra
-  srcname: luarocks
-  binname: lua53-luarocks
-  visiblename: lua53-luarocks
-  version: 3.13.0
-  origversion: 3.13.0-5
-  status: newest
-  summary: Deployment and management system for Lua modules
-  licenses:
-    - custom
 - repo: pardus_21
   subrepo: main
   srcname: luarocks
@@ -2684,19 +2594,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - devel
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: luarocks
-  binnames:
-    - luarocks
-  visiblename: luarocks
-  version: 2.4.2
-  origversion: 2.4.2+dfsg-1
-  status: outdated
-  maintainers:
-    - gareuselesinge@debian.org
-  categories:
-    - interpreters
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: luarocks
@@ -2708,62 +2605,6 @@
   status: outdated
   maintainers:
     - gareuselesinge@debian.org
-  categories:
-    - interpreters
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: luarocks
-  binnames:
-    - luarocks
-  visiblename: luarocks
-  version: 3.8.0
-  origversion: 3.8.0+dfsg1-1
-  status: outdated
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - kapouer@melix.org
-  categories:
-    - interpreters
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: luarocks
-  binnames:
-    - luarocks
-  visiblename: luarocks
-  version: 3.8.0
-  origversion: 3.8.0+dfsg1-1
-  status: outdated
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - kapouer@melix.org
-  categories:
-    - interpreters
-- repo: raspbian_stable
-  subrepo: main
-  srcname: luarocks
-  binnames:
-    - luarocks
-  visiblename: luarocks
-  version: 3.8.0
-  origversion: 3.8.0+dfsg1-1
-  status: outdated
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - kapouer@melix.org
-  categories:
-    - interpreters
-- repo: raspbian_testing
-  subrepo: main
-  srcname: luarocks
-  binnames:
-    - luarocks
-  visiblename: luarocks
-  version: 3.11.1
-  origversion: 3.11.1+dfsg-3
-  status: outdated
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - kapouer@melix.org
   categories:
     - interpreters
 - repo: ravenports
