@@ -57,12 +57,31 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 6 | 0 | 3 | 0 |
-| last60d | 2026-10-10 | 0 | 12 | 8 | 1 | 3 | 8 |
-| 90d | 2026-09-10 | 0 | 15 | 11 | 2 | 4 | 21 |
-| last180d | 2026-06-12 | 0 | 39 | 12 | 7 | 6 | 52 |
-| 360d | 2025-12-14 | 1 | 54 | 16 | 13 | 17 | 83 |
-| last720d | 2024-12-19 | 69 | 89 | 22 | 44 | 49 | 168 |
+| 30d | 2026-11-10 | 0 | 0 | 5 | 0 | 3 | 0 |
+| last60d | 2026-10-11 | 0 | 8 | 8 | 1 | 3 | 8 |
+| 90d | 2026-09-11 | 0 | 15 | 11 | 2 | 4 | 21 |
+| last180d | 2026-06-13 | 0 | 39 | 12 | 7 | 6 | 52 |
+| 360d | 2025-12-15 | 1 | 54 | 16 | 13 | 17 | 83 |
+| last720d | 2024-12-20 | 69 | 89 | 22 | 44 | 49 | 168 |
+
+## Distribution status
+
+Reported by **245** distros on [repology.org](https://repology.org/project/luarocks). **88** are ✅ on the latest upstream release, **128** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.11.1` | ⚠️ outdated |
+| Debian 14 | `3.11.1` | ⚠️ outdated |
+| Debian 13 | `3.8.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.8.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.8.0` | ⚠️ outdated |
+| Arch | `3.13.0` | ✅ latest |
+| Homebrew | `3.13.0` | ✅ latest |
+| Fedora rawhide | `3.13.0` | ✅ latest |
+| Nix unstable | `3.13.0-1` | untrusted |
+| Void | `3.13.0` | ✅ latest |
+| Alpine edge | `3.13.0` | ✅ latest |
+| openSUSE Tumbleweed | `3.13.0` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +92,4 @@ Install metadata for luarocks lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:33:16Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:09:06Z._
