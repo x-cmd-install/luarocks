@@ -57,31 +57,12 @@ x install luarocks
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 5 | 0 | 3 | 0 |
-| last60d | 2026-10-11 | 0 | 8 | 8 | 1 | 3 | 8 |
-| 90d | 2026-09-11 | 0 | 15 | 11 | 2 | 4 | 21 |
-| last180d | 2026-06-13 | 0 | 39 | 12 | 7 | 6 | 52 |
-| 360d | 2025-12-15 | 1 | 54 | 16 | 13 | 17 | 83 |
-| last720d | 2024-12-20 | 69 | 89 | 22 | 44 | 49 | 168 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/luarocks) 上共有 **245** 个发行版报告此项目。**88** 个 ✅ 已是最新上游版本，**128** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `3.11.1` | ⚠️ outdated |
-| Debian 14 | `3.11.1` | ⚠️ outdated |
-| Debian 13 | `3.8.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.8.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.8.0` | ⚠️ outdated |
-| Arch | `3.13.0` | ✅ latest |
-| Homebrew | `3.13.0` | ✅ latest |
-| Fedora rawhide | `3.13.0` | ✅ latest |
-| Nix unstable | `3.13.0-1` | untrusted |
-| Void | `3.13.0` | ✅ latest |
-| Alpine edge | `3.13.0` | ✅ latest |
-| openSUSE Tumbleweed | `3.13.0` | ✅ latest |
+| 30d | 2026-11-11 | 0 | 0 | 5 | 0 | 3 | 0 |
+| last60d | 2026-10-12 | 0 | 8 | 8 | 1 | 3 | 8 |
+| 90d | 2026-09-12 | 0 | 15 | 11 | 2 | 4 | 21 |
+| last180d | 2026-06-14 | 0 | 39 | 12 | 7 | 5 | 52 |
+| 360d | 2025-12-16 | 1 | 54 | 16 | 13 | 17 | 83 |
+| last720d | 2024-12-21 | 69 | 89 | 21 | 44 | 49 | 168 |
 
 ## 改进这些数据
 
@@ -92,4 +73,4 @@ luarocks 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T15:09:06Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T17:16:31Z._
