@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 607 · **Open PRs**: 36 · **Closed issues**: 857 · **Open issues**: 221 · **Commits**: 2995
+- **Releases**: 69 · **Merged PRs**: 607 · **Open PRs**: 37 · **Closed issues**: 857 · **Open issues**: 221 · **Commits**: 2995
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 6 | 0 | 3 | 0 |
-| last60d | 2026-10-27 | 0 | 1 | 11 | 0 | 4 | 1 |
-| 90d | 2026-09-27 | 0 | 15 | 12 | 2 | 4 | 21 |
-| last180d | 2026-06-29 | 0 | 38 | 15 | 7 | 6 | 51 |
-| 360d | 2025-12-31 | 1 | 52 | 19 | 10 | 17 | 74 |
-| last720d | 2025-01-05 | 69 | 88 | 24 | 43 | 49 | 161 |
+| 30d | 2026-11-27 | 0 | 0 | 7 | 0 | 3 | 0 |
+| last60d | 2026-10-28 | 0 | 0 | 12 | 0 | 4 | 1 |
+| 90d | 2026-09-28 | 0 | 15 | 13 | 2 | 4 | 21 |
+| last180d | 2026-06-30 | 0 | 38 | 16 | 7 | 6 | 51 |
+| 360d | 2026-01-01 | 1 | 52 | 20 | 10 | 17 | 74 |
+| last720d | 2025-01-06 | 69 | 87 | 25 | 43 | 49 | 161 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for luarocks lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:48:58Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:46:20Z._
