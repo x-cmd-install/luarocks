@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,764 · **Forks**: 487 · **Open issues**: 1,078 · **Contributors**: 121
+- **Stars**: 3,764 · **Forks**: 488 · **Open issues**: 1,078 · **Contributors**: 121
 
 ## Totals (cumulative)
 
-- **Releases**: 69 · **Merged PRs**: 607 · **Open PRs**: 37 · **Closed issues**: 857 · **Open issues**: 221 · **Commits**: 2995
+- **Releases**: 69 · **Merged PRs**: 607 · **Open PRs**: 38 · **Closed issues**: 857 · **Open issues**: 221 · **Commits**: 2995
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 7 | 0 | 3 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 12 | 0 | 4 | 1 |
-| 90d | 2026-09-28 | 0 | 15 | 13 | 2 | 4 | 21 |
-| last180d | 2026-06-30 | 0 | 38 | 16 | 7 | 6 | 51 |
-| 360d | 2026-01-01 | 1 | 52 | 20 | 10 | 17 | 74 |
-| last720d | 2025-01-06 | 69 | 87 | 25 | 43 | 49 | 161 |
+| 30d | 2026-11-28 | 0 | 0 | 8 | 0 | 3 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 13 | 0 | 4 | 0 |
+| 90d | 2026-09-29 | 0 | 15 | 14 | 1 | 4 | 21 |
+| last180d | 2026-07-01 | 0 | 38 | 17 | 7 | 6 | 49 |
+| 360d | 2026-01-02 | 1 | 52 | 21 | 10 | 17 | 74 |
+| last720d | 2025-01-07 | 69 | 87 | 26 | 43 | 49 | 160 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for luarocks lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:46:20Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:50:14Z._
