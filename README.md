@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,765 · **Forks**: 488 · **Open issues**: 1,078 · **Contributors**: 121
+- **Stars**: 3,764 · **Forks**: 489 · **Open issues**: 1,078 · **Contributors**: 121
 
 ## Totals (cumulative)
 
@@ -57,31 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 9 | 0 | 3 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 14 | 0 | 4 | 0 |
-| 90d | 2026-10-01 | 0 | 15 | 15 | 1 | 4 | 21 |
-| last180d | 2026-07-03 | 0 | 38 | 18 | 7 | 6 | 49 |
-| 360d | 2026-01-04 | 1 | 52 | 22 | 10 | 17 | 74 |
-| last720d | 2025-01-09 | 69 | 87 | 27 | 43 | 49 | 160 |
-
-## Distribution status
-
-Reported by **246** distros on [repology.org](https://repology.org/project/luarocks). **87** are ✅ on the latest upstream release, **129** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.11.1` | ⚠️ outdated |
-| Debian 14 | `3.11.1` | ⚠️ outdated |
-| Debian 13 | `3.8.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.8.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.8.0` | ⚠️ outdated |
-| Arch | `3.13.0` | ✅ latest |
-| Homebrew | `3.13.0` | ✅ latest |
-| Fedora rawhide | `3.13.0` | ✅ latest |
-| Nix unstable | `3.13.0-1` | untrusted |
-| Void | `3.13.0` | ✅ latest |
-| Alpine edge | `3.13.0` | ✅ latest |
-| openSUSE Tumbleweed | `3.13.0` | ✅ latest |
+| 30d | 2026-12-01 | 0 | 0 | 8 | 0 | 1 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 14 | 0 | 4 | 0 |
+| 90d | 2026-10-02 | 0 | 15 | 15 | 1 | 4 | 21 |
+| last180d | 2026-07-04 | 0 | 37 | 18 | 7 | 6 | 49 |
+| 360d | 2026-01-05 | 1 | 52 | 22 | 10 | 17 | 74 |
+| last720d | 2025-01-10 | 69 | 87 | 27 | 43 | 49 | 160 |
 
 ## Improve this data
 
@@ -92,4 +73,4 @@ Install metadata for luarocks lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:37:01Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:31:17Z._
